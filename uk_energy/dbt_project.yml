@@ -33,3 +33,5 @@ models:
   uk_energy:
     staging:
       +materialized: view
+    intermediate:
+      +materialized: view
