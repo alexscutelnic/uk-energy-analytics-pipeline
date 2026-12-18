@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_carbon_intensity
+    description: One row per half-hour settlement period, deduplicated to the latest ingestion.
+    columns:
+      - name: reading_from_at
+        data_tests:
+          - unique
+          - not_null
+      - name: reading_to_at
+        data_tests:
+          - not_null
+      - name: intensity_band
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['very low', 'low', 'moderate', 'high', 'very high']
+      - name: actual_gco2_per_kwh
+        data_tests:
+          - not_null:
+              config:
+                severity: warn
