@@ -1,5 +1,5 @@
 import os
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import requests
 from dagster import (
@@ -42,7 +42,7 @@ def carbon_intensity_raw(context: AssetExecutionContext) -> MaterializeResult:
     records = response.json()["data"]
 
     # 3. Flatten, stamp with metadata, and keep only readings inside this partition
-    ingested_at = datetime.now(timezone.utc).isoformat()
+    ingested_at = datetime.now(UTC).isoformat()
     rows = [
         {
             "from_time": r["from"],

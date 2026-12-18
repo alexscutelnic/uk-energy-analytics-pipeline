@@ -1,5 +1,5 @@
 import os
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import requests
 from dagster import (
@@ -39,7 +39,7 @@ def weather_raw(context: AssetExecutionContext) -> MaterializeResult:
     """One day of hourly weather for five UK cities, landed in BigQuery raw_dev."""
 
     partition_date = context.partition_key
-    ingested_at = datetime.now(timezone.utc).isoformat()
+    ingested_at = datetime.now(UTC).isoformat()
     rows = []
 
     for city in CITIES:
