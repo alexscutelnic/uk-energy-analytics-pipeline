@@ -1,0 +1,12 @@
+uk_energy:
+  target: ci
+  outputs:
+    ci:
+      type: bigquery
+      method: oauth
+      project: uk-energy-pipeline
+      dataset: staging_ci
+      location: EU
+      threads: 4
+      job_execution_timeout_seconds: 300
+      priority: interactive

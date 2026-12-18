@@ -4,6 +4,6 @@
     {%- elif target.name == 'prod' -%}
         {{ custom_schema_name | trim }}
     {%- else -%}
-        {{ custom_schema_name | trim }}_dev
+        {{ custom_schema_name | trim }}_{{ target.name }}
     {%- endif -%}
 {%- endmacro %}
