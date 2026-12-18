@@ -19,10 +19,10 @@ Data covers **1 August 2025 to 17 December 2026** (504 days, ~24,000 half-hourly
 
 | Season | Cleanest hours (UK time) | Avg gCO₂/kWh | Dirtiest hours | Avg gCO₂/kWh |
 |---|---|---|---|---|
-| Winter | ~1–3am | ~106 | 4–6pm | ~165–169 |
-| Spring | 11am–1pm | ~80 | 6–8pm | ~142–146 |
-| Summer | 12–2pm | ~83 | 7–9pm | ~158–163 |
-| Autumn | ~1–3am | ~110 | 5–7pm | ~156–161 |
+| Winter | 1–3am | 106–109 | 4–6pm | 165–169 |
+| Spring | 11am–1pm | 80–82 | 6–8pm | 142–146 |
+| Summer | 12–2pm | 83–85 | 7–9pm | 158–163 |
+| Autumn | 1–3am | 110–111 | 5–7pm | 156–161 |
 
 In winter the cleanest hours are in the middle of the night, when demand is lowest. In spring and summer they move to midday, when solar output is strongest. The evening peak is the dirtiest time in every season. On a winter evening at 5pm the grid is in the "low" or "very low" carbon band only 4–9% of the time.
 
