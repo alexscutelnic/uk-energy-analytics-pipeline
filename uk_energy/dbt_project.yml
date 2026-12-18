@@ -33,5 +33,10 @@ models:
   uk_energy:
     staging:
       +materialized: view
+      +schema: staging
     intermediate:
       +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts
